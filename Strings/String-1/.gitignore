@@ -1,0 +1,15 @@
+# Ignore object files
+*.o
+*.obj
+
+# Ignore executables
+main
+*.exe
+
+# Ignore temporary files
+*.log
+*.out
+*.swp
+
+# Ignore OS files
+.DS_Store
