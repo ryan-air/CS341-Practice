@@ -1,0 +1,10 @@
+# Object files
+*.o
+
+# Executables
+fork_exec_wait
+*.out
+
+# Backup files
+*~
+*.swp
