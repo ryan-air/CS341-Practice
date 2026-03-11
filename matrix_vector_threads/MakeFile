@@ -1,0 +1,16 @@
+CC=gcc
+CFLAGS=-Wall -Wextra -pthread -g
+
+all: matvec
+
+matvec: main.o matvec.o
+	$(CC) $(CFLAGS) main.o matvec.o -o matvec
+
+main.o: main.c matvec.h
+	$(CC) $(CFLAGS) -c main.c
+
+matvec.o: matvec.c matvec.h
+	$(CC) $(CFLAGS) -c matvec.c
+
+clean:
+	rm -f *.o matvec
